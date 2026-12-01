@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(18, 18, 20);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    background-color: rgb(47, 47, 56);
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 20px;
+}
+.left{
+    font-size: 1.5rem;
+    
+}
+.Intro{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50vh;
+}
+#leftsection{
+    font-size: 2rem;
+    line-height: 1.9;
+}
+.high{
+    color: #ab91d5;
+}
+.low{
+    color: #1f449f;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
+nav ul li a:hover{
+    color: #1339e3;
+    font-size: 1.3rem;
+}
+#element{
+    color: #10b146;
+    
+}
+#about{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#Skills{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#contact {
+    padding: 40px;
+    color: white;
+    background-color: #121217;
+}
+
+#contact h1 {
+    text-align: center;
+    font-size: 35px;
+}
+
+/* Form container */
+
+.contact-container {
+    width: 60%;
+    margin: auto;
+    padding: 25px;
+
+    border: 2px solid #737797;
+    border-radius: 15px;
+}
+
+/* Form fields */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+
+    background-color: #121249;
+    color: white;
+
+    border: 1px solid #464b65;
+    border-radius: 8px;
+}
+
+/* Submit button */
+
+#contactForm button {
+    padding: 12px 25px;
+
+    background-color: #2b2945;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Success message */
+
+#result {
+    color: lightgreen;
+    text-align: center;
+}
+
+.more-container {
+    width: 60%;
+    margin: 30px auto;
+    padding: 25px;
+
+    background-color: #050526;
+    border: 2px solid #20243f;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+#toggleBtn {
+    padding: 12px 25px;
+
+    background-color: #9a95ff;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#extraInfo {
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+}
